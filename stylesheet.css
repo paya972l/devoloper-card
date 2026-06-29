@@ -1,0 +1,39 @@
+.card{
+    
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #130909;
+    align-items: center;
+    background-color: rgb(219, 231, 231);
+    text-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(30, 171, 23, 0.1);
+    horizontal-align: center;
+
+    
+}
+
+    
+
+.img{
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    right bottom: 20px;
+    left bottom: 20px;
+    border-radius: 20%;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+.card:hover{
+    background-color: rgb(222, 219, 231);
+    box-shadow: 0 4px 8px rgba(31, 106, 27, 0.1);
+    border-radius: 10px;
+}
